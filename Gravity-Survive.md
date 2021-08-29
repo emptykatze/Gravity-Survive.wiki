@@ -1,5 +1,3 @@
-# **_Bienvenido a la wiki de Gravity Survive_**
-
 ### **¿Qué es Gravity Survive?**
 
 Gravity Survive es un juego hecho en python donde deberá llevar un cohete con su tripulación de vuelta a casa teniendo que pasar por diversos sistemas planetarios bajo condiciones no favorables.
