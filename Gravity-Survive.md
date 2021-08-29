@@ -9,3 +9,4 @@ Para instalar el juego descargue y ejecute el archivo llamado "Instalable Gravit
 ### **Niveles y controles**
 
 El juego tiene 50 niveles divididos en 3 mundos que se desbloquearan progresivamente y en donde la dificultad va aumentando, los primeros son un tutorial y los últimos son muy difíciles. El cohete es un circulo blanco y sus controles son las flechas del teclado. las funciones de otras teclas son; p: pausa, r: reiniciar y espacio: pantalla completa.
+
